@@ -1,0 +1,8 @@
+- id: performerQuickScrape
+  name: Performer Quick Scrape
+  metadata:
+    description: "Adds a button to the Performer page to search configured stash-boxes (StashDB, ThePornDB, JAVStash, or any other stash-box) for the performer to scrape and replace or merge metadata."
+  version: 0.4.0
+  date: 2026-12-15 03:56:49
+  path: performerQuickScrape.zip
+  sha256: 44eaa1d8784bd031305b917aebe84b8de037c3710eabaf15f4860b0db10ccd43

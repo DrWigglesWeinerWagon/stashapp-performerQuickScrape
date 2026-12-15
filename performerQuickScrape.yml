@@ -1,0 +1,8 @@
+name: Performer Quick Scrape
+description: Adds a button to the Performer page that searches your configured stash-boxes (StashDB, ThePornDB, JAVStash) and lets you review and merge the scraped metadata into the performer before anything is saved.
+version: 0.4.0
+ui:
+  javascript:
+    - performerQuickScrape.js
+  css:
+    - performerQuickScrape.css
