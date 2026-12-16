@@ -2,7 +2,7 @@
 
 A [Stash](https://github.com/stashapp/stash) UI plugin that adds a button to the **Performer** page. It searches your configured stash-boxes (StashDB, ThePornDB, JAVStash, or any other stash-box) for the performer and lets you review and merge the scraped metadata before anything is saved.
 
-Version: **0.4.0**
+Version: **0.4.0** (testing)
 
 Based on the studio search in [studioTools](https://github.com/k6cc/stash-jav-tools), which does the same multi-source search for studios. The button icon, tooltip, button style, source selector and dialog look follow studioTools.
 
@@ -71,6 +71,6 @@ Not published to a plugin source yet. Install manually:
 
 ## License
 
-MIT.
+Released under the MIT License.
 
 The button icon is the "download-cloud" icon from [Feather Icons](https://feathericons.com) (MIT), as used by studioTools.
